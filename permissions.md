@@ -78,7 +78,8 @@ Bash(code:*)           # VS Code 열기
 Bash(where.exe:*)      # 실행파일 위치 조회 (Windows)
 Bash(which:*)          # 실행파일 위치 조회 (Linux/Mac)
 Bash(chcp:*)           # 코드페이지 변경 (Windows)
-WebFetch               # 웹 페이지 조회 (전체 허용)
+WebFetch               # URL로 웹 페이지 조회
+WebSearch              # 키워드로 웹 검색
 ```
 
 > **WebFetch**: 특정 도메인만 허용하려면 `WebFetch(domain:example.com)` 형식 사용.
@@ -110,7 +111,8 @@ WebFetch               # 웹 페이지 조회 (전체 허용)
       "Bash(git submodule:*)",
       "Bash(git -C:*)",
       "Bash(code:*)",
-      "WebFetch"
+      "WebFetch",
+      "WebSearch"
     ]
   }
 }
