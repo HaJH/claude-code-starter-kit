@@ -9,6 +9,7 @@ Claude Code가 이 폴더를 읽고 사용자 환경에 맞게 대화형으로 �
 ```
 starter-kit/
   plugins.md                    <- 추천 플러그인 목록 + 설명 + 설정법
+  permissions.md                <- 권한 설정 가이드 + 추천 허용 목록
   claude-md-template.md         <- CLAUDE.md 작성 가이드 + 템플릿 (글로벌/프로젝트)
   hooks/
     windows-toast.json          <- Windows 토스트 알림 훅 (응답 완료 알림)
